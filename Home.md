@@ -3,7 +3,7 @@ Mario klon
 
 Startade kodningen av mario klonen, gjorde så att en rektangel och linge ritas ut, fixade en bufferStrategy och försökte lägga till keylistners, men dem ville inte fungera.
 
-Andra lektionen fick jag keylisrners att fungera, jag försökte och få en bättre bufferstrategy men det gick inte.
+Andra lektionen fick jag keylistners att fungera, jag försökte och få en bättre bufferstrategy men det gick inte.
 
 Tredje lektionen så bytte jag från bufferstrategyn till en framerate som Magnus hade gjort. Jag började också att försöka få ett fungerande hopp, som gick så där.
 
